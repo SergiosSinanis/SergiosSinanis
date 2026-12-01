@@ -4,7 +4,7 @@
 ---
 
 - 🎓 42 École Paris Alumni
-- 🔭 Currently Working @Linkaband
+- 🔭 Currently Working [@Linkaband](https://linkaband.com/)
 - 🌱 Digital Products, Creative Industries & Entrepreneurship
 - 🌐 BSc Finance, Production and Media
 - 🇫🇷 🇺🇸 🇬🇷
