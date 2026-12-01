@@ -22,7 +22,7 @@ Product Engineer focusing on Digital Project Management, trained at [42 École P
 
 Currently working in the industry designing and building web & mobile applications while deepening my expertise in product development, project management, system infrastructure and cybersecurity. I focus on building scalable, secure end-to-end solutions across the full development lifecycle, from backend to deployment.
 
-With hands-on experience across engineering, artistic production and business development, I leverage creative thinking, technical understanding and a goal-oriented approach: evolving ideas into concrete projects, from initial conception and analytical planning to development, production and delivery.
+With hands-on experience across engineering, media production and business development, I leverage creative thinking, technical understanding and a goal-oriented approach: evolving ideas into concrete projects, from initial conception and analytical planning to development, production and delivery.
 
 **Areas of interest:** Web & Systems Engineering, Business Development, Creative & Cultural Project Production.
 
