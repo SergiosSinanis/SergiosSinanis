@@ -24,7 +24,7 @@ Currently working in the industry designing and building web & mobile applicatio
 
 With hands-on experience across engineering, artistic production and business development, I leverage creative thinking, technical understanding and a goal-oriented approach : evolving ideas into concrete projects, from initial conception and analytical planning to development, production and delivery.
 
-**Areas of interest:** Business Development, Web & Systems Engineering, Creative & Cultural Project Production.
+**Areas of interest:** Web & Systems Engineering, Business Development, Creative & Cultural Project Production.
 
 <strong style="font-size: 32px;">🖥️ **Languages & Tools**</strong>  
 ---
