@@ -24,7 +24,7 @@ With hands-on experience across artistic production, business and software devel
 
 Currently developing my experience in digital product development, project management and system architecture, with a particular interest in the cultural, media and entertainment industries. I focus on building scalable, secure solutions across the full development lifecycle, from backend to deployment.
 
-Areas of interest: Creative & Cultural Project Production, Project Management & Business Development, Technology & System Architecture, Media & Audiovisual Production
+**Areas of interest:** Creative & Cultural Project Production, Project Management & Business Development, Technology & System Architecture, Media & Audiovisual Production
 
 <strong style="font-size: 32px;">🖥️ **Languages & Tools**</strong>  
 ---
