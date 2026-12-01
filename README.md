@@ -18,13 +18,13 @@
 <strong style="font-size: 32px;">🚀 Professional Summary</strong> 
 ---
 
-Full-Stack Web Developer focusing on Digital Project Management, trained at [42 École Paris](https://42.fr/en/alumni/) with a strong foundation in C/C++, system architecture and software engineering. 
+Product Engineer focusing on Digital Project Management, trained at [42 École Paris](https://42.fr/en/alumni/) with a strong foundation in C/C++, system architecture and software engineering. 
 
-With a background in business, finance and media production, I bring both technical and strategic thinking to my projects.
+With hands-on experience across artistic production, business and software development, I bring together creative thinking, technical understanding and a project-oriented approach. I enjoy understanding how ideas evolve into products and projects, from initial conception and strategic planning to development, production and delivery.
 
-Currently working in the industry designing and building web & mobile applications while deepening my expertise in product management, system infrastructure and cybersecurity. I focus on developing scalable, secure apps and systems, while expanding into web3, cloud and network security to deliver end-to-end, production-ready solutions from backend to deployment.
+Currently developing my experience in digital product development, project management and system architecture, with a particular interest in the cultural, media and entertainment industries. I focus on building scalable, secure solutions across the full development lifecycle, from backend to deployment.
 
-Interests: Project Management, Web & Mobile Development, System Architecture, Cloud, Web3.
+Areas of interest: Creative & Cultural Project Production, Project Management & Business Development, Technology & System Architecture, Media & Audiovisual Production
 
 <strong style="font-size: 32px;">🖥️ **Languages & Tools**</strong>  
 ---
@@ -126,10 +126,11 @@ Interests: Project Management, Web & Mobile Development, System Architecture, Cl
 - 🐳 **Containerization software**: Docker
 - ⌨️ **Code Editors/IDEs**: VS Code, Visual Studio, JetBrains IDEs (IntelliJ, PyCharm, Rider)
 
-<strong style="font-size: 32px;">🌐 **Connect with me**</strong> 
+<strong style="font-size: 32px;">🌐 **Let's connect**</strong> 
 ---
 
-Thanks for stopping by! Check out my repositories and feel free to star any projects you like. 🚀
+I enjoy connecting with people bringing together technology, business, creativity and culture to develop new ideas and projects.
 
-I’m always open to discussing new ideas, collaborations, or just chatting about tech! Feel free to reach out to me through [Discord](https://discord.com/users/1158834543353151599) or by
-[e-mail](mailto:sergio.sinanis@gmail.com).
+Always open to interesting projects, collaborations and conversations.
+
+Feel free to explore my repositories or get in touch! [Discord](https://discord.com/users/1158834543353151599) [e-mail](mailto:sergio.sinanis@gmail.com).
