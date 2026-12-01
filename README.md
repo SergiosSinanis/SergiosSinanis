@@ -18,13 +18,13 @@
 <strong style="font-size: 32px;">🚀 Professional Summary</strong> 
 ---
 
-Product Engineer focusing on Digital Project Management, trained at [42 École Paris](https://42.fr/en/alumni/) with a strong foundation in C/C++, system architecture and software development. 
+Product Engineer focusing on Digital Product and Project Management, trained at [42 École Paris](https://42.fr/en/alumni/) with a strong foundation in software development, system architecture and digital strategy. 
 
-With hands-on experience across artistic production, business and software development, I bring together creative thinking, technical understanding and a project-oriented approach. I enjoy understanding how ideas evolve into products and projects, from initial conception and strategic planning to development, production and delivery.
+With hands-on experience across artistic production, business and software development, I bring together creative thinking, technical understanding and a goal-oriented approach. I enjoy understanding how ideas evolve into concrete projects, from initial conception and analytical planning to development, production and delivery.
 
-Currently developing my experience in digital product development, project management and system architecture, with a particular interest in the cultural, media and entertainment industries. I focus on building scalable, secure solutions across the full development lifecycle, from backend to deployment.
+Currently working in the industry designing and building web & mobile applications while deepening my expertise in product development, project management, system infrastructure and cybersecurity. I focus on building scalable, secure end-to-end solutions across the full development lifecycle, from backend to deployment.
 
-**Areas of interest:** Creative & Cultural Project Production, Project Management & Business Development, Technology & System Architecture, Media & Audiovisual Production
+**Areas of interest:** Business Development, Web & Systems Engineering, Creative & Cultural Project Production.
 
 <strong style="font-size: 32px;">🖥️ **Languages & Tools**</strong>  
 ---
@@ -129,8 +129,8 @@ Currently developing my experience in digital product development, project manag
 <strong style="font-size: 32px;">🌐 **Let's Connect**</strong> 
 ---
 
-I enjoy connecting with people bringing together technology, business, creativity and culture to develop new ideas and projects.
+I enjoy connecting with people bringing together technology, business, creativity and culture to develop new concepts and projects.
 
-Always open to interesting projects, collaborations and conversations.
+Always open to interesting connections, collaborations and discussions.
 
-Feel free to explore my repositories or get in touch by [Discord](https://discord.com/users/1158834543353151599) or [e-mail](mailto:sergio.sinanis@gmail.com).
+Feel free to explore my repositories and get in touch by [Discord](https://discord.com/users/1158834543353151599) or [e-mail](mailto:sergio.sinanis@gmail.com).
