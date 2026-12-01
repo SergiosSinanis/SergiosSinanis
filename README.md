@@ -18,7 +18,7 @@
 <strong style="font-size: 32px;">🚀 Professional Summary</strong> 
 ---
 
-Product Engineer focusing on Digital Product and Project Management, trained at [42 École Paris](https://42.fr/en/alumni/) with a strong foundation in software development, system architecture and digital strategy. 
+Product Engineer focusing on Digital Project Management, trained at [42 École Paris](https://42.fr/en/alumni/) with a strong foundation in software development, system architecture and digital strategy. 
 
 With hands-on experience across artistic production, business and software development, I bring together creative thinking, technical understanding and a goal-oriented approach. I enjoy understanding how ideas evolve into concrete projects, from initial conception and analytical planning to development, production and delivery.
 
