@@ -3,9 +3,10 @@
 <strong style="font-size: 44px;">Hi there! 👋</strong>
 ---
 
-- 🌱 42 École Paris
-- 🔭 Currently Learning @Linkaband
-- 🌐 BSc Finance
+- 🎓 42 École Paris Alumni
+- 🔭 Currently Working @Linkaband
+- 🌱 Digital Products, Creative Industries & Entrepreneurship
+- 🌐 BSc Finance, Production and Media
 - 🇫🇷 🇺🇸 🇬🇷
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=flat-square)](https://www.linkedin.com/in/sergios-sinanis/)
