@@ -126,11 +126,11 @@ Currently developing my experience in digital product development, project manag
 - 🐳 **Containerization software**: Docker
 - ⌨️ **Code Editors/IDEs**: VS Code, Visual Studio, JetBrains IDEs (IntelliJ, PyCharm, Rider)
 
-<strong style="font-size: 32px;">🌐 **Let's connect**</strong> 
+<strong style="font-size: 32px;">🌐 **Let's Connect**</strong> 
 ---
 
 I enjoy connecting with people bringing together technology, business, creativity and culture to develop new ideas and projects.
 
 Always open to interesting projects, collaborations and conversations.
 
-Feel free to explore my repositories or get in touch! [Discord](https://discord.com/users/1158834543353151599) [e-mail](mailto:sergio.sinanis@gmail.com).
+Feel free to explore my repositories or get in touch by [Discord](https://discord.com/users/1158834543353151599) or [e-mail](mailto:sergio.sinanis@gmail.com).
