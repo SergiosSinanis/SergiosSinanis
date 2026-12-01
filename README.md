@@ -129,7 +129,7 @@ With hands-on experience across engineering, artistic production and business de
 <strong style="font-size: 32px;">🌐 **Let's Connect**</strong> 
 ---
 
-I enjoy connecting with people bringing together technology, business, creativity and culture to develop new concepts and projects.
+I enjoy connecting with people bringing together technology, business and culture to develop new concepts and projects.
 
 Always open to interesting connections, collaborations and discussions.
 
