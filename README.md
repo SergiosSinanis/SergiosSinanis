@@ -101,7 +101,7 @@ With hands-on experience across engineering, artistic production and business de
 - ⚙️ C / C++: ✨✨✨
 - 🐘 PHP: ✨✨
 - 🎯 Dart / Flutter: ✨✨
-- 💡 Node.js : ✨✨✨
+- 💡 Node.js: ✨✨✨
 - 🧠 Next.js / React.js: ✨✨
 - 🗄️ SQL / MySQL: ✨✨
 - 🐳 Docker: ✨✨✨
@@ -110,10 +110,10 @@ With hands-on experience across engineering, artistic production and business de
 <!-- - 🔧 ASP.NET Core: ✨
 -->
 
-<strong style="font-size: 32px;">🌐 Network & Infrastructure Architecture</strong>
+<strong style="font-size: 32px;">🌐 Network & Infrastructure </strong>
 ---
 
-- ⚙️ System & API architecture (client-server-database patterns, REST API design, and service separation)
+- ⚙️ Systems & API Architecture (client-server-database patterns, REST API design, and service separation)
 - 🛡️ Network security systems (firewalls, ports, TLS, secure protocols)
 - 🔍 Containerized service environments & dependency isolation using Docker  
 - 📡 Application deployment & cloud operations (end-to-end deployment, configurations, backup, and security on cloud)
